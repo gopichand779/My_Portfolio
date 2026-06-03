@@ -1,9 +1,9 @@
-# 🌐 Varun Kumar – Portfolio
+# 🌐   Gopi chand – Portfolio
 
 This is my personal **portfolio website**, built using **React + Vite** and deployed on **GitHub Pages**.  
 It showcases my projects, certifications, and skills in a clean and modern UI.  
 
-🔗 **Live Website:** [Varun Kumar – Portfolio](https://varunkumar310.github.io/My_Portfolio/)  
+🔗 **Live Website:** [Gopi chand – Portfolio](https://Gopihand779.github.io/My_Portfolio/)  
 
 ---
 
@@ -33,7 +33,7 @@ If you want to run this project locally:
 
 ```bash
 # Clone the repository
-git clone https://github.com/VarunKumar310/My_Portfolio.git
+git clone https://github.com/Gopichand779/My_Portfolio.git
 
 # Go into the project folder
 cd My_Portfolio
